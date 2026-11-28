@@ -3,7 +3,7 @@
 Hi! This repository has my Tableau assignment work, the datasets I used, and the requirement document. 
 
 You can view and interact with my live dashboard here:  
-👉 **[View Live Dashboard on Tableau Public](https://public.tableau.com/authoring/Assignment_17952909929040/Question-1#1)**
+👉 **[View Live Dashboard on Tableau Public](https://public.tableau.com:9443/views/Assignment_17952909929040/Question-1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
 ---
 
